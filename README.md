@@ -83,7 +83,8 @@ This project demonstrates how machine learning and time-series techniques can be
 
 ---
 
-## 📂 Project Structure.              ├── data/
+## 📂 Project Structure.              
+├── data/
 ├── notebooks/
 ├── models/
 ├── visuals/
